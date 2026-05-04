@@ -1,0 +1,116 @@
+strategy:
+  refresh_seconds: 1800
+
+funds:
+  - id: jia-shi-chip
+    fund_code: '017469'
+    display_name: 嘉实上证科创板芯片ETF发起联接A
+    market: cn
+    category: cn_equity
+    role: primary
+    priority_rank: 1
+  - id: ping-an-satellite
+    fund_code: '018123'
+    display_name: 平安中证卫星产业指数A
+    market: cn
+    category: cn_equity
+    role: primary
+    priority_rank: 2
+  - id: tianhong-ai
+    fund_code: '011839'
+    display_name: 天弘中证人工智能主题指数A
+    market: cn
+    category: cn_equity
+    role: primary
+    priority_rank: 3
+  - id: tianhong-kechuang50
+    fund_code: '013317'
+    display_name: 天弘中证科创创业50ETF联接A
+    market: cn
+    category: cn_equity
+    role: primary
+    priority_rank: 4
+  - id: huatai-strategic
+    fund_code: '005409'
+    display_name: 华泰柏瑞战略新兴产业混合A
+    market: cn
+    category: cn_equity
+    role: primary
+    priority_rank: 5
+  - id: gf-ndaq100
+    fund_code: '270042'
+    display_name: 广发纳斯达克100ETF联接人民币A
+    market: us
+    category: us_equity
+    role: primary
+    priority_rank: 6
+  - id: yifangda-gold-c
+    fund_code: '002963'
+    display_name: 易方达黄金ETF联接C
+    market: glb
+    category: gold
+    role: primary
+    priority_rank: 7
+  - id: morgan-sp500
+    fund_code: '019305'
+    display_name: 摩根标普500指数(QDII)人民币A
+    market: us
+    category: us_equity
+    role: primary
+    priority_rank: 8
+  - id: guotai-300
+    fund_code: '020011'
+    display_name: 国泰沪深300指数A
+    market: cn
+    category: cn_equity
+    role: primary
+    priority_rank: 9
+  - id: fuguo-chemical
+    fund_code: '016122'
+    display_name: 富国中证细分化工产业主题ETF联接A
+    market: cn
+    category: cn_equity
+    role: primary
+    priority_rank: 10
+  - id: yfd-hstech
+    fund_code: '013308'
+    display_name: 易方达恒生科技ETF联接A
+    market: hk
+    category: hk_equity
+    role: primary
+    priority_rank: 11
+  - id: nffm-nonferrous
+    fund_code: '014429'
+    display_name: 南方有色金属ETF联接A
+    market: cn
+    category: commodity
+    role: primary
+    priority_rank: 12
+  - id: sdic-silver
+    fund_code: '161226'
+    display_name: 国投瑞银白银期货(LOF)A
+    market: glb
+    category: commodity
+    role: primary
+    priority_rank: 13
+  - id: yfd-gold-miners
+    fund_code: '020411'
+    display_name: 易方达中证沪深港黄金产业股票A
+    market: glb
+    category: gold
+    role: primary
+    priority_rank: 14
+  - id: gf-vision-c
+    fund_code: '010147'
+    display_name: 广发远见智选混合C
+    market: cn
+    category: cn_equity
+    role: primary
+    priority_rank: 15
+  - id: huatai-jingqi
+    fund_code: '011353'
+    display_name: 华泰柏瑞景气汇选三年持有A
+    market: cn
+    category: cn_equity
+    role: primary
+    priority_rank: 16
